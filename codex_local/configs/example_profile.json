@@ -1,0 +1,15 @@
+{
+  "site_name": "Example Buenos Aires",
+  "latitude_deg": -34.6037,
+  "longitude_deg": -58.3816,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-01-01"
+  },
+  "sampling": {
+    "mode": "average",
+    "step_hours": 3
+  },
+  "keep_intermediate": false
+}

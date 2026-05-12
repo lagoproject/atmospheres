@@ -1,0 +1,15 @@
+{
+  "site_name": "Base San Martin, Antartida",
+  "latitude_deg": -68.13,
+  "longitude_deg": -67.10,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "sampling": {
+    "mode": "average",
+	    "step_hours": 8
+  },
+  "keep_intermediate": false
+}

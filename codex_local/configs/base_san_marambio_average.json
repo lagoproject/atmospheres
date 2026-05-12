@@ -1,0 +1,15 @@
+{
+  "site_name": "Base Marambio, Antartida",
+  "latitude_deg": -64.23,
+  "longitude_deg": -56.63,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-01-01"
+  },
+  "sampling": {
+    "mode": "average",
+    "step_hours": 6
+  },
+  "keep_intermediate": false
+}
